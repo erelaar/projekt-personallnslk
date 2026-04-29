@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background: papayawhip;
+  color: white;
+}
+
+#burger_king{
+    color: saddlebrown;
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+}
+nav ul li a{
+    text-decoration: none;
+    color: saddlebrown;
+}
+
+.signup-box {
+  width: 320px;
+  margin: 80px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #4b2c20;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+input:focus {
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.error {
+  color: #f87171;
+  font-size: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #3b82f6;
+  color: #4b2c20;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: papayawhip;
+  cursor: not-allowed;
+}
+#sign_up{
+    color: white;
+    background-color: #4b2c20;
+    padding: 10px;
+    border-radius: 7px;
+    border: 3px solid white;
+}
+.footer{
+    width: 100%;
+    background-color: #d9c7a7;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer .text-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}

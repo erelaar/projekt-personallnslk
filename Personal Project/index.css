@@ -1,0 +1,201 @@
+#burger_king{
+    color: saddlebrown;
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+}
+nav ul li a{
+    text-decoration: none;
+    color: saddlebrown;
+}
+body{
+    background-color: papayawhip;
+}
+.photo {
+width: 600px;
+background: #f3f3f3;
+border-radius: 20px;
+overflow: hidden;
+font-family: Arial, sans-serif;
+margin-left: 100px;
+margin-bottom: 100px;
+margin-top: 100px;
+
+
+}
+
+.photo-img {
+width: 100%;
+display: flex;
+;
+}
+
+.photo-content {
+padding: 20px;
+}
+
+.photo-content h2 {
+font-size: 20px;
+color: #4b2c20;
+margin-bottom: 10px;
+}
+
+.photo-content p {
+font-size: 14px;
+color: #333;
+line-height: 1.5;
+}
+
+.link {
+display: inline-block;
+margin-top: 10px;
+color: #4b2c20;
+text-decoration: underline;
+}
+
+.btn {
+display: block;
+margin-top: 20px;
+padding: 12px;
+width: 100%;
+border: 2px solid #4b2c20;
+border-radius: 30px;
+background: transparent;
+color: #4b2c20;
+font-weight: bold;
+cursor: pointer;
+}
+
+.btn:hover {
+background: #4b2c20;
+color: white;
+}
+#sign_up{
+    color: white;
+    background-color: #4b2c20;
+    padding: 10px;
+    border-radius: 7px;
+    border: 3px solid white;
+}
+#sign_up:hover{
+    background-color: white;
+    color: #4b2c20;
+    border: 3px solid #4b2c20;
+
+}
+
+.img{
+    width: 50%;
+}
+.text{
+    width: 50%;
+}
+.card{
+    display:flex;
+    align-items: center;
+    
+}
+#text{
+    color: #4b2c20;
+    
+    
+}
+#btn2{
+    color: white;
+    background-color: red;
+    padding: 20px;
+    border-radius: 30px;
+    border: 3px solid white;
+    
+}
+#btn2 a{
+    text-decoration: none;
+    color: black;
+}
+#btn2:hover{
+    background-color: white;
+    color: red;
+    border: 3px solid red;
+
+}
+#btn3{
+    color: red;
+    background-color: white;
+    padding: 20px;
+    border-radius: 30px;
+    border: 3px solid red;
+}
+#btn3 a{
+    text-decoration: none;
+    color: black;
+}
+#btn3:hover{
+    background-color: red;
+    color: white;
+    border: 3px solid white;
+
+}
+#burger{
+    margin-left: 400px;
+    margin-top: 50px;
+    
+}
+.footer{
+    width: 100%;
+    background-color: #d9c7a7;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.footer .text-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* .photo2 {
+width: 600px;
+
+background: #f3f3f3;
+border-radius: 20px;
+overflow: hidden;
+font-family: Arial, sans-serif;
+margin-bottom: 100px;
+
+
+}
+
+.photo2-img {
+width: 100%;
+display: block;
+;
+}
+
+.photo2-content {
+padding: 20px;
+}
+
+.photo2-content h2 {
+font-size: 20px;
+color: #4b2c20;
+margin-bottom: 10px;
+}
+
+.photo2-content p {
+font-size: 14px;
+color: #333;
+line-height: 1.5;
+} */
+
+#card2{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+

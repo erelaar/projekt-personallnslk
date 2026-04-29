@@ -1,0 +1,91 @@
+body {
+font-family: Arial;
+background: #f5f5f5;
+text-align: center;
+}
+
+h1 {
+color: #5a2d0c;
+}
+
+.container {
+width: 300px;
+margin: auto;
+}
+
+.promo input {
+width: 100%;
+padding: 10px;
+border-radius: 10px;
+border: none;
+margin-bottom: 15px;
+}
+
+.card {
+width: 350px;
+height: 100px;
+display: flex;
+align-items: center;
+background: white;
+padding: 10px;
+margin: 10px 0;
+border-radius: 15px;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+cursor: pointer;
+}
+
+.card img {
+width: 70px;
+margin-right: 10px;
+}
+
+.card h3 {
+margin: 0;
+font-size: 16px;
+}
+
+.card p {
+margin: 5px 0 0;
+font-size: 12px;
+color: gray;
+}
+
+.card:hover {
+transform: scale(1.02);
+}
+
+#burger_king{
+    color: saddlebrown;
+    text-align: center;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+}
+nav ul li a{
+    text-decoration: none;
+    color: saddlebrown;
+}
+
+
+body{
+    background-color: papayawhip;
+}
+
+#sign_up{
+    color: white;
+    background-color: #4b2c20;
+    padding: 10px;
+    border-radius: 7px;
+    border: 3px solid white;
+}
+#sign_up:hover{
+    background-color: white;
+    color: #4b2c20;
+    border: 3px solid #4b2c20;
+
+}
+
+
+
